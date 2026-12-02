@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="main-container">
+        <div id="heading">
+            <h1>Knowledge Hub</h1>
+            <p>Share what you know. Learn something new.</p>
+        </div>
+        <div id="search-container">
+            <label for="search-input">Search Questions</label>
+            <input type="text" id="search-input" name="search-input" placeholder="Search Questions">
+             <label for="category-filter">Filter by Category</label>
+            <select id="category-filter">
+                <option value="All">All Categories</option>
+                <option value="HTML">HTML</option>
+                <option value="CSS">CSS</option>
+                <option value="JavaScript">JavaScript</option>
+                <option value="Python">Python</option>
+                <option value="C++">C++</option>
+                <option value="Java">Java</option>
+                <option value="Kotlin">Kotlin</option>
+                <option value="Physics">Physics</option>
+                <option value="Maths">Maths</option>
+                <option value="Chemistry">Chemistry</option>
+                <option value="GeneralKnowledge">General Knowledge</option>
+            </select>
+        </div>
+        <div id="question-container">
+            <p>Community Questions</p>
+            <div id="questions-list">
+            </div>
+        </div>
+        <div id="form-container">
+            <form id="qa-form">
+                <p>Share your Knowledge</p>
+                <label for="question-input">Your Question</label>
+                <input type="text" id="question-input" name="question-input" placeholder="Enter your question">
+                <label for="answer-input">Your Answer</label>
+                <textarea id="answer-input" name="answer-input" placeholder="Write your answer here!"></textarea>
+                <label for="category-select">Select the category</label>
+                <select id="category-select" name="category-select">
+                    <option value="HTML">HTML</option>
+                    <option value="CSS">CSS</option>
+                    <option value="JavaScript">JavaScript</option>
+                    <option value="Python">Python</option>
+                    <option value="C++">C++</option>
+                    <option value="Java">Java</option>
+                    <option value="Kotlin">Kotlin</option>
+                    <option value="Physics">Physics</option>
+                    <option value="Maths">Maths</option>
+                    <option value="Chemistry">Chemistry</option>
+                    <option value="GeneralKnowledge">General Knowledge</option>
+                </select>
+                <button type="submit" id="submit-btn">Submit Q&A</button>
+            </form>
+        </div>
+    </div>
+    <script src="index.js"></script>
+</body>
+</html>
